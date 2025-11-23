@@ -1,0 +1,83 @@
+{
+  "clients": [
+    {
+      "id": "c_amit",
+      "name": "Amit Sharma",
+      "phone": "9876543210",
+      "email": "amit.sharma@lawfirm.com",
+      "address": "Flat 12, Green Apartments, Pune",
+      "dob": "1978-05-14",
+      "notes": "Corporate counsel for clients in Mumbai area"
+    },
+    {
+      "id": "c_neha",
+      "name": "Neha Reddy",
+      "phone": "9123456780",
+      "email": "neha.reddy@example.com",
+      "address": "21 Oak Street, Bangalore",
+      "dob": "1985-11-22",
+      "notes": "Family law client"
+    }
+  ],
+  "cases": [
+    {
+      "id": "case_1",
+      "title": "Amit vs XYZ Pvt Ltd - Breach of Contract",
+      "clientId": "c_amit",
+      "status": "Active",
+      "court": "Commercial Court, Mumbai",
+      "caseType": "Contract",
+      "stage": "Discovery",
+      "created": 1620000000000,
+      "estimatedFees": 120000,
+      "summary": "Claim for unpaid invoices and damages."
+    },
+    {
+      "id": "case_2",
+      "title": "Neha - Child Custody",
+      "clientId": "c_neha",
+      "status": "Active",
+      "court": "Family Court, Bangalore",
+      "caseType": "Family",
+      "stage": "Mediation",
+      "created": 1625000000000,
+      "estimatedFees": 45000,
+      "summary": "Child custody and maintenance dispute."
+    }
+  ],
+  "hearings": [
+    {
+      "id": "h1",
+      "caseId": "case_1",
+      "date": "2025-12-05T10:00:00.000Z",
+      "type": "Pre-trial",
+      "outcome": "Pending",
+      "location": "Courtroom 2A",
+      "notes": "Submit discovery documents",
+      "reminderMinutes": 120
+    },
+    {
+      "id": "h2",
+      "caseId": "case_2",
+      "date": "2025-12-12T11:00:00.000Z",
+      "type": "Mediation",
+      "outcome": "Pending",
+      "location": "Mediation Hall 1",
+      "notes": "Prepare family settlement proposal",
+      "reminderMinutes": 1440
+    }
+  ],
+  "payments": [
+    {
+      "id": "p1",
+      "caseId": "case_1",
+      "amount": 50000,
+      "date": "2025-10-01T00:00:00.000Z",
+      "status": "Paid",
+      "method": "Bank Transfer",
+      "notes": "Initial retainer",
+      "invoice": "INV-2025-001"
+    }
+  ],
+  "attachments": []
+}

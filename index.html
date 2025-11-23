@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>CaseManager PWA v4</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#2563eb">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <div id="app" class="mobile-container">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">⚖️</div>
+        <div class="titles">
+          <div class="title">CaseManager</div>
+          <div class="subtitle">Legal case tracker</div>
+        </div>
+      </div>
+      <div class="top-actions">
+        <button id="calendar-btn" title="Calendar" aria-label="Calendar">📅</button>
+        <button id="btn-backup" title="Export backup">⬇️</button>
+        <button id="btn-import" title="Import JSON">⬆️</button>
+      </div>
+    </header>
+
+    <nav class="tabs" role="navigation" aria-label="Main tabs">
+      <button data-route="dashboard" class="active">Dashboard</button>
+      <button data-route="clients">Clients</button>
+      <button data-route="cases">Cases</button>
+      <button data-route="hearings">Hearings</button>
+      <button data-route="payments">Payments</button>
+    </nav>
+
+    <main id="view" class="view" role="main"></main>
+
+    <footer class="footer-actions" role="contentinfo">
+      <select id="quick-add-select" aria-label="Quick add">
+        <option value="">Quick add...</option>
+        <option value="client">New Client</option>
+        <option value="case">New Case</option>
+        <option value="hearing">New Hearing</option>
+        <option value="payment">New Payment</option>
+      </select>
+      <button id="btn-quick-add">Add</button>
+    </footer>
+
+    <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+      <div class="modal-content">
+        <button id="modal-close" class="modal-close">✖</button>
+        <div id="modal-body"></div>
+      </div>
+    </div>
+  </div>
+
+<script src="app.js"></script>
+<script>
+if('serviceWorker' in navigator){ navigator.serviceWorker.register('sw.js').catch(console.error); }
+</script>
+</body>
+</html>
